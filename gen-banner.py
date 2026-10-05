@@ -1,4 +1,7 @@
+import io
 import subprocess
+
+import uharfbuzz as hb
 
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -19,7 +22,37 @@ def font(pattern):
 
 
 REGULAR = font("Liberation Mono:regular")
-BOLD = font("Liberation Mono:bold")
+NAME = TTFont("fonts/poppins-600-latin.woff2")
+
+
+def shaped(face, text, x, y, size):
+    """Like outline, but laid out by HarfBuzz so the font's kerning applies."""
+    data = io.BytesIO()
+    face.flavor = None
+    face.save(data)
+    hb_font = hb.Font(hb.Face(hb.Blob(data.getvalue())))
+    buf = hb.Buffer()
+    buf.add_str(text)
+    buf.guess_segment_properties()
+    hb.shape(hb_font, buf, {"kern": True, "liga": False})
+
+    glyphs = face.getGlyphSet()
+    order = face.getGlyphOrder()
+    scale = size / face["head"].unitsPerEm
+    svg = SVGPathPen(glyphs)
+    left, right = None, None
+    pen_x = x
+    for info, pos in zip(buf.glyph_infos, buf.glyph_positions):
+        name = order[info.codepoint]
+        transform = (scale, 0, 0, -scale, pen_x + pos.x_offset * scale, y - pos.y_offset * scale)
+        glyphs[name].draw(TransformPen(svg, transform))
+        bounds = BoundsPen(glyphs)
+        glyphs[name].draw(TransformPen(bounds, transform))
+        if bounds.bounds:
+            left = bounds.bounds[0] if left is None else left
+            right = bounds.bounds[2]
+        pen_x += pos.x_advance * scale
+    return svg.getCommands(), left, right
 
 
 def outline(face, text, x, y, size, tracking=0):
@@ -44,8 +77,8 @@ def outline(face, text, x, y, size, tracking=0):
 
 
 def banner(t):
-    name, name_left, name_right = outline(BOLD, "Hugo Sales", 56, 92, 64, tracking=2)
-    role, _, _ = outline(REGULAR, "full stack developer, Porto", 56, 166, 22)
+    name, name_left, name_right = shaped(NAME, "Hugo Sales", 56, 96, 68)
+    role, _, _ = outline(REGULAR, "full stack developer, Porto", 56, 176, 22)
 
     bx, by, bw, bh = 880, 124, 336, 64
     row = bh / 2
@@ -56,7 +89,7 @@ def banner(t):
         REGULAR, "hugo@hsal.es", bx + 80, by + row + 22, 16
     )[0]
 
-    dim_y = 118
+    dim_y = 130
     l, r = round(name_left, 1), round(name_right, 1)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
   <defs>
