@@ -44,7 +44,7 @@ def outline(face, text, x, y, size, tracking=0):
 
 
 def banner(t):
-    name, name_left, name_right = outline(BOLD, "HUGO SALES", 56, 92, 64, tracking=2)
+    name, name_left, name_right = outline(BOLD, "Hugo Sales", 56, 92, 64, tracking=2)
     role, _, _ = outline(REGULAR, "full stack developer, Porto", 56, 166, 22)
 
     bx, by, bw, bh = 880, 124, 336, 64
