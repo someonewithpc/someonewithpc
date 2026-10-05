@@ -27,4 +27,4 @@ When a tool I use has a bug, I'd rather fix it than work around it. Some of what
 
 ### Off the screen
 
-I design parts in FreeCAD for my own projects and for products, and I like making physical things
+I design parts in FreeCAD for my own projects and for products, and I like making physical things. For my 10 inch rack I made the mounts that hold a Banana Pi R4 router and an ONTi switch. I've also made Gridfinity bins and holders for my tools, like calipers, scissors, soldering tips and a rotary grinder
