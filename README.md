@@ -24,6 +24,12 @@ When a tool I use has a bug, I'd rather fix it than work around it. Some of what
 - {fmt}: [the `n` specifier for tuples and pairs](https://github.com/fmtlib/fmt/pull/4107)
 - Leaflet's type definitions: updates for [1.8](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/61339) and [1.9](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/62487), then [`strictNullChecks`](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/69238)
 
+### Smaller things
+
+- [paper](https://github.com/someonewithpc/paper): pages you turn by folding the corner, as custom elements with components for React, Vue, Svelte, Solid and Astro
+- Claude Code mods: [keep-going](https://github.com/someonewithpc/claude-mod-keep-going) gets unattended sessions through usage limits, API errors and full contexts, and [compact-agents](https://github.com/someonewithpc/claude-mod-compact-agents) hands a running subagent's task to a fresh one
+- [libfprint-elanpress](https://github.com/someonewithpc/libfprint-elanpress): libfprint with the elanpress driver for ELAN press fingerprint sensors and fixes not merged upstream yet, as a Nix flake
+
 ### Before that
 
 - **GNU social, 2021 to 2022.** I was a core maintainer and led the v3 rewrite, about 1,200 commits funded by an NLnet NGI0 grant. It moved the eldest federated social network to Symfony 5 with a modular, event-driven design
