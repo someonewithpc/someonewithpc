@@ -9,7 +9,7 @@ You can try demos of that work at **[hsal.es](https://hsal.es)**. The site's sou
 
 This year a lot of my time has gone into Linux. I've sent more than 45 [kernel patches](https://lore.kernel.org/all/?q=f:hugo@hsal.es), across the AMD display driver, the DRM core and ACPI power management, and maintainers at AMD and SUSE have reviewed them. They fix display modes lost across suspend and hotplug, backlight steps that were too coarse and CPU frequency caps that ignored boost
 
-I'm looking for my next full stack role. Write to [hugo@hsal.es](mailto:hugo@hsal.es)
+I'm looking for my next role, in full stack or systems work. Write to [hugo@hsal.es](mailto:hugo@hsal.es)
 
 ### Upstream
 
