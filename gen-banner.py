@@ -78,7 +78,7 @@ def outline(face, text, x, y, size, tracking=0):
 
 def banner(t):
     name, name_left, name_right = shaped(NAME, "Hugo Sales", 56, 96, 68)
-    role, _, _ = outline(REGULAR, "full stack developer, Porto", 56, 176, 22)
+    role, _, _ = outline(REGULAR, "full stack and native developer, Porto", 56, 176, 22)
 
     bx, by, bw, bh = 880, 124, 336, 64
     row = bh / 2

@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img alt="Hugo Sales, full stack developer in Porto. hsal.es, hugo@hsal.es" src="banner-light.svg">
+  <img alt="Hugo Sales, full stack and native developer in Porto. hsal.es, hugo@hsal.es" src="banner-light.svg">
 </picture>
 
 I'm a full stack and native developer in Porto, Portugal. From 2022 to 2026 I worked remotely for Visrez, building tools hotels and resorts use to plan events and show off their venues. That meant an interactive resort map in React and Mapbox, a 3D event space app in Vue and Three.js, and the Ruby on Rails backend behind both. I proposed the map product and built most of it, and it grew to dozens of clients paying around $20k a year each
