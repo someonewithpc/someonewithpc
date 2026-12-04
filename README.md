@@ -5,7 +5,7 @@
 
 I'm a full stack developer in Porto, Portugal. From 2022 to 2026 I worked remotely for Visrez, building tools hotels and resorts use to plan events and show off their venues. That meant an interactive resort map in React and Mapbox, a 3D event space app in Vue and Three.js, and the Ruby on Rails backend behind both. I proposed the map product and built most of it, and it grew to dozens of clients paying around $20k a year each
 
-You can try demos of that work at **[hsal.es](https://hsal.es)**. The site's source is in [cv](https://github.com/someonewithpc/cv), and it's where most of my commits go right now
+You can try demos of that work at **[hsal.es](https://hsal.es)**. The site's source is in [cv](https://github.com/someonewithpc/cv)
 
 I'm looking for my next full stack role. Write to [hugo@hsal.es](mailto:hugo@hsal.es)
 
