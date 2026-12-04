@@ -15,6 +15,9 @@ I'm looking for my next full stack role. Write to [hugo@hsal.es](mailto:hugo@hsa
 
 When a tool I use has a bug, I'd rather fix it than work around it. Some of what got merged:
 
+- Linux: the [eDP native-mode fix](https://lore.kernel.org/all/20261024163347.2413649-1-hugo@hsal.es/) and its KUnit tests, which AMD merged into amd-staging-drm-next
+- GCC: a [fix for a GCC 16 miscompile](https://inbox.sourceware.org/gcc-patches/20261016105048.1126852-1-hugo@hsal.es/T/) that crashed FreeCAD's geometry kernel, on master and backported to GCC 16
+- power-profiles-daemon: [saving the user's action and battery-aware choices correctly](https://gitlab.freedesktop.org/upower/power-profiles-daemon/-/merge_requests/240)
 - Astro's Rust compiler: fixes for [combinators inside `:global()`](https://github.com/withastro/compiler-rs/pull/61) and [JSX in object literals](https://github.com/withastro/compiler-rs/pull/58)
 - React: [`transitionrun`, `transitionstart` and `transitioncancel` events](https://github.com/react/react/pull/27345)
 - Symfony: [ICU formatted messages in `trans`](https://github.com/symfony/symfony/pull/37371)
